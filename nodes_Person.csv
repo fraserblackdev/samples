@@ -1,0 +1,5 @@
+person_id,name,archetype
+user_full,Alice Full,full
+user_finance,Bob Finance,finance_only
+user_health,Carol Health,health_only
+user_calendar,David Calendar,calendar_only
